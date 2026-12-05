@@ -1,0 +1,13 @@
+CAMPUS FOOD CARNIVAL 2026
+
+Stall 1: Gujarati Thali House
+Items: Gujarati Thali, Fafda, Dhokla
+Price: Rs. 80 - 150
+
+Stall 2: South Indian Express
+Items: Masala Dosa, Idli, Uttapam
+Price: Rs. 60 - 120
+
+Stall 3: Chinese Food Corner
+Items: Noodles, Manchurian, Fried Rice
+Price: Rs. 70 - 140
