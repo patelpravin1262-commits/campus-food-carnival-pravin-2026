@@ -11,3 +11,6 @@ Price: Rs. 60 - 120
 Stall 3: Chinese Food Corner
 Items: Noodles, Manchurian, Fried Rice
 Price: Rs. 70 - 140
+Stall 4: Sweet Treats
+Items: Ice Cream, Brownie, Chocolate Cake
+Price: Rs. 50 - 100
